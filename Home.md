@@ -7,7 +7,15 @@
 *软件环境准备：Git-2.20.1-64-bit 已经上传到钉钉群里，可以自行下载。*
 
 安装步骤：按照正常的步骤点击正常往下执行即可。
+```python
+@requires_authorization
+class SomeClass:
+    pass
 
+if __name__ == '__main__':
+    # A comment
+    print 'hello world'
+```
 安装完成后，先确定一个存放和上传文件的文件夹，在这个文件夹右键__打开git bash here
 就会出现一个类似于linux的交互页面，然后可以在里面输入指令
 > 1.首先 要设置一下自己的邮箱和用户名：
